@@ -1,0 +1,100 @@
+{
+  "dataset": "statsmodels.datasets.macrodata",
+  "n_obs": 203,
+  "n_features": 16,
+  "period_start": "1959Q1",
+  "period_end": "2009Q3",
+  "window_quarters": 4,
+  "input_features": [
+    "realgdp",
+    "realcons",
+    "realinv",
+    "realgovt",
+    "realdpi",
+    "cpi",
+    "m1",
+    "tbilrate",
+    "unemp",
+    "pop",
+    "infl",
+    "realint"
+  ],
+  "target": "realgdp",
+  "split_counts": {
+    "train": 139,
+    "validation": 29,
+    "test": 31
+  },
+  "split_method": "chronological 70%/15%/15%",
+  "seed": 42,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "torch": "2.10.0+cpu",
+  "mlp_selected": {
+    "name": "MLP_lr001",
+    "hidden": 16,
+    "activation": "relu",
+    "dropout": 0.0,
+    "lr": 0.01,
+    "optimizer": "Adam",
+    "batch": 16,
+    "epochs": 113
+  },
+  "rf_selected": {
+    "max_depth": null,
+    "n_estimators": 300
+  },
+  "rnn_selected": {
+    "LSTM_hidden": 16,
+    "GRU_hidden": 16,
+    "epochs_LSTM": 197,
+    "epochs_GRU": 130,
+    "optimizer": "Adam",
+    "learning_rate": 0.003
+  },
+  "results": [
+    {
+      "Model": "Random Forest",
+      "MAE": 1478.799964116187,
+      "RMSE": 1590.2603957443207,
+      "R2": -5.488890307923888,
+      "Bias": -1478.799964116187,
+      "Relative_MAE_pct": 11.749424934387207,
+      "Directional_Accuracy": 0.16129032258064516,
+      "Waktu_training_detik": 0.714400053024292
+    },
+    {
+      "Model": "MLP/ANN",
+      "MAE": 236.39529418945312,
+      "RMSE": 256.9507035649056,
+      "R2": 0.830592155456543,
+      "Bias": -200.89881896972656,
+      "Relative_MAE_pct": 1.8782179355621338,
+      "Directional_Accuracy": 0.22580645161290322,
+      "Waktu_training_detik": 0.8612451553344727
+    },
+    {
+      "Model": "LSTM",
+      "MAE": 1245.486083984375,
+      "RMSE": 1317.236121581852,
+      "R2": -3.452061653137207,
+      "Bias": -1245.486083984375,
+      "Relative_MAE_pct": 9.895689964294434,
+      "Directional_Accuracy": 0.16129032258064516,
+      "Waktu_training_detik": 2.4953103065490723
+    },
+    {
+      "Model": "GRU",
+      "MAE": 933.285400390625,
+      "RMSE": 1011.7881139349286,
+      "R2": -1.6267156600952148,
+      "Bias": -933.285400390625,
+      "Relative_MAE_pct": 7.415179252624512,
+      "Directional_Accuracy": 0.16129032258064516,
+      "Waktu_training_detik": 2.3018667697906494
+    }
+  ],
+  "note": "The dataset ends in 2009Q3; results are a retrospective benchmark, not a current macroeconomic forecast."
+}

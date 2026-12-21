@@ -1,0 +1,16 @@
+{
+  "rows": 203,
+  "columns": 14,
+  "missing_values_total": 0,
+  "export_columns_after_enrichment": 17,
+  "duplicate_rows": 0,
+  "start_period": "1959Q1",
+  "end_period": "2009Q3",
+  "target_min": 2710.349,
+  "target_max": 13415.266,
+  "target_mean": 7221.171901477834,
+  "target_std": 3214.956043957166,
+  "train_targets": "1960Q1\u20131994Q3",
+  "validation_targets": "1994Q4\u20132001Q4",
+  "test_targets": "2002Q1\u20132009Q3"
+}

@@ -31,8 +31,8 @@ Konfigurasi MLP/ANN dipilih berdasarkan validation MAE; pada evaluasi test, MLP/
 | 1 | Notebook utama | `notebooks/UAS_SDPM_Macrodata.ipynb` | Notebook eksekusi berisi data, EDA, pipeline, eksperimen, evaluasi, dan output. |
 | 2 | Kode Python | `src/complete_experiment.py` | Pipeline lengkap dan reproducible. |
 | 3 | Laporan PDF | `report/Laporan_Proyek_SDPM.pdf` | Berisi hasil aktual, tabel, grafik, keterbatasan, dan referensi. |
-| 4 | Google Colab | `colab/PANDUAN_COLAB.md` | Notebook siap diunggah; URL share perlu dibuat dari akun Google pemilik. |
-| 5 | Video demonstrasi | Tidak disertakan | Dikerjakan sendiri oleh mahasiswa. |
+| 4 | Google Colab | `colab/PANDUAN_COLAB.md` | https://colab.research.google.com/drive/1FXPy1QOdDCZ98wzUl1dTtkLQLcNWWx3k?usp=sharing |
+| 5 | Video demonstrasi | video yt | link pada laporan |
 | 6 | Repository GitHub | Struktur direktori proyek ini + `GITHUB_PUBLISH.md` | Git-ready; URL remote perlu dibuat pada akun GitHub pemilik. |
 | 7 | Dashboard/workbook | `dashboard/Dashboard_UAS_SDPM.xlsx` | Terisi data model, metrik, eksperimen, KPI, dan grafik. |
 | 8 | Slide presentasi | `presentation/Presentasi_UAS_SDPM.pptx` | 12 slide berisi data, metode, hasil, keputusan, dan risiko. |
@@ -54,4 +54,4 @@ Dataset berasal dari Statsmodels dan didokumentasikan sebagai US Macroeconomic D
 
 ## Publikasi Colab dan GitHub
 
-Notebook dan semua file repository tersedia lokal dalam ZIP ini. URL Colab belum dapat dibagikan sebelum notebook diunggah ke akun Google pemilik. GitHub remote belum dibuat sebelum akun GitHub dihubungkan; ikuti `GITHUB_PUBLISH.md`. Setelah repo publik tersedia, notebook dapat dibuka melalui Colab dari GitHub.
+Notebook dan semua file repository tersedia lokal dalam ZIP ini. 

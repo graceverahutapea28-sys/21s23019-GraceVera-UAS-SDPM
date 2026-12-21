@@ -54,11 +54,6 @@ Konfigurasi MLP/ANN dipilih berdasarkan validation MAE; pada evaluasi test, MLP/
 
 Dataset berasal dari Statsmodels dan didokumentasikan sebagai US Macroeconomic Data 1959Q1–2009Q3. Dokumentasi menyebut 203 observasi, 14 variabel, serta sumber FRED dan BLS; dataset berstatus public domain. File CSV yang digunakan disertakan pada `data/macrodata.csv` dan diturunkan langsung dari objek dataset Statsmodels yang dipakai saat eksekusi. Sumber: https://www.statsmodels.org/stable/datasets/generated/macrodata.html.
 
-## Pengungkapan penggunaan AI
-
-Paket ini dibuat dengan bantuan AI untuk kode Python, eksperimen, perhitungan, visualisasi, dan penulisan dokumen, mengikuti pembaruan izin dosen yang disampaikan oleh mahasiswa. Mahasiswa tetap perlu memeriksa, memahami, dan mampu menjelaskan kode, parameter, output, dan interpretasi sebelum pengumpulan.
-
-
 ## Publikasi Colab dan GitHub
 
 Notebook dan semua file repository tersedia lokal dalam ZIP ini. URL Colab belum dapat dibagikan sebelum notebook diunggah ke akun Google pemilik. GitHub remote belum dibuat sebelum akun GitHub dihubungkan; ikuti `GITHUB_PUBLISH.md`. Setelah repo publik tersedia, notebook dapat dibuka melalui Colab dari GitHub.

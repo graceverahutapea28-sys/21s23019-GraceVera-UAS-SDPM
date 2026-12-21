@@ -12,8 +12,6 @@
 **Jenis masalah:** time-series forecasting / regresi satu kuartal ke depan.  
 **Dataset:** US Macroeconomic Data dari `statsmodels.datasets.macrodata`, data kuartalan 1959Q1–2009Q3, 203 observasi, 14 variabel, public domain. Sumber resmi dan definisi variabel: https://www.statsmodels.org/stable/datasets/generated/macrodata.html.
 
-> **Catatan pemilihan dataset:** rancangan awal memakai UCI Bike Sharing, tetapi file dataset tidak dapat diunduh dari lingkungan eksekusi. Untuk menghindari data buatan, proyek final memakai dataset makroekonomi public domain yang memang tersedia pada instalasi Statsmodels. Dataset dan batasannya dijelaskan secara konsisten pada laporan.
-
 ## Hasil pengujian akhir
 Split data dibuat kronologis 70% train, 15% validation, dan 15% test setelah pembentukan window 4 kuartal. Jumlah sampel supervised: 199 (139 train, 29 validation, 31 test). Test set 2002Q1–2009Q3.
 

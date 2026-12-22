@@ -32,7 +32,7 @@ Konfigurasi MLP/ANN dipilih berdasarkan validation MAE; pada evaluasi test, MLP/
 | 2 | Kode Python | `src/complete_experiment.py` | Pipeline lengkap dan reproducible. |
 | 3 | Laporan PDF | `report/Laporan_Proyek_SDPM.pdf` | Berisi hasil aktual, tabel, grafik, keterbatasan, dan referensi. |
 | 4 | Google Colab | `colab/PANDUAN_COLAB.md` | https://colab.research.google.com/drive/1FXPy1QOdDCZ98wzUl1dTtkLQLcNWWx3k?usp=sharing |
-| 5 | Video demonstrasi | video yt | link pada laporan |
+| 5 | Video demonstrasi | video yt | https://youtu.be/iwAl-OJGyks  |
 | 6 | Repository GitHub | Struktur direktori proyek ini + `GITHUB_PUBLISH.md` | Git-ready; URL remote perlu dibuat pada akun GitHub pemilik. |
 | 7 | Dashboard/workbook | `dashboard/Dashboard_UAS_SDPM.xlsx` | Terisi data model, metrik, eksperimen, KPI, dan grafik. |
 | 8 | Slide presentasi | `presentation/Presentasi_UAS_SDPM.pptx` | 12 slide berisi data, metode, hasil, keputusan, dan risiko. |
